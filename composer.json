@@ -1,9 +1,9 @@
 {
     "name": "galvao/libzupt-php",
-    "description": "An utilitarian component that reduces code repetition, increases reusability and provides a simplistic out-of-the-box CRUD-use of laminas-db, while implementing - whenever possible without enforcing - some sensible standards.",
+    "description": "Usage of libzupt to be able to implement post-quantum resistant cryptography",
     "type": "library",
-    "keywords": ["laminas", "laminas-db", "database"],
-    "homepage": "https://github.com/galvao/laminas-db-companion",
+    "keywords": ["cryptography"],
+    "homepage": "https://github.com/galvao/libzupt-php",
     "license": "Apache-2.0",
     "authors": [
         {"name": "Er Galvão Abbott", "email": "galvao@php.net", "homepage": "https://galvao.eti.br"}
